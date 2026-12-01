@@ -1,0 +1,6 @@
+{
+  "name": "مصطفى العزب | أخصائي نفسي وباحث في علم النفس المعرفي",
+  "description": "الموقع الرسمي للأخصائي النفسي والباحث في علم النفس المعرفي مصطفى أحمد العزب - جلسات علاج نفسي، تقييم إكلينيكي، ومركز Creatology للاستشارات والإبداع.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
